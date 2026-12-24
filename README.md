@@ -4,7 +4,7 @@ Softens the glare when a bright window takes over your screen. Switch from a dar
 
 <img src="docs/panel.png" width="300" alt="Squint's settings, with a slider for how bright a white screen may get">
 
-For macOS 15 or later, on Apple silicon and Intel.
+[Download for macOS 15 or later](https://apps.aryamanchandra.com/squint), for Apple silicon and Intel.
 
 The first time you open it, click **Allow Screen Recording** and switch Squint on in System Settings. It starts by itself, or after reopening if macOS asks for that. From then on it lives in the menu bar. If the menu bar is too full to show it, open Squint again to see its settings.
 
