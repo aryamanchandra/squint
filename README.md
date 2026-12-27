@@ -2,6 +2,10 @@
 
 Softens the glare when a bright window takes over your screen. Switch from a dark editor to a white web page, PDF or Finder window and Squint turns the display down within half a second, then brings it back up once the screen is dark again.
 
+<img src="docs/demo.gif" width="600" alt="A white page replaces a dark editor and softens to grey a moment later, then the dark editor comes back at full brightness">
+
+This is an animation, because screen recordings don't show the dimming.
+
 <img src="docs/panel.png" width="300" alt="Squint's settings, with a slider for how bright a white screen may get">
 
 [Download for macOS 15 or later](https://apps.aryamanchandra.com/squint), for Apple silicon and Intel.
